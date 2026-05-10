@@ -1,0 +1,12 @@
+schema_version: 1
+kind: harness_template_member_snapshot
+orbit_id: docs
+member_source: install_orbit
+snapshot:
+    exported_paths:
+        - docs/docs.md
+        - docs/docs/README.md
+    file_digests:
+        docs/docs.md: 4701c892c2c2814d9d8a86c2861bd065f84c155672de44c5ca4c6c759c237071
+        docs/docs/README.md: 71ff1ddf1f86756b21ea92196670c3058796ff177095c734e732a975ddac4bd7
+    variables: {}

@@ -1,0 +1,24 @@
+schema_version: 1
+kind: harness_template
+template:
+    package:
+        type: harness
+        name: hyard-demo-product-lab
+    default_template: false
+    created_from_branch: main
+    created_from_commit: 3c43c2cdbb37b3ad5ee9b2e055df0940d308a0ff
+    created_at: 2026-05-10T00:47:52Z
+packages:
+    - package:
+        type: orbit
+        name: docs
+    - package:
+        type: orbit
+        name: release
+    - package:
+        type: orbit
+        name: review
+root_guidance:
+    agents: true
+    humans: true
+    bootstrap: false

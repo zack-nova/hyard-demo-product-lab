@@ -1,0 +1,12 @@
+schema_version: 1
+kind: harness_template_member_snapshot
+orbit_id: review
+member_source: install_orbit
+snapshot:
+    exported_paths:
+        - docs/review.md
+        - docs/review/README.md
+    file_digests:
+        docs/review.md: 13983bee03090f409b5d2096e21312d21615784cad301e148cdc0dd79c27e1b4
+        docs/review/README.md: 56f42049e6ac3496a503d8fb6ca1b8ad2edbbdc1851c6146a8d43e214bca5851
+    variables: {}
