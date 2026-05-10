@@ -1,0 +1,13 @@
+schema_version: 1
+orbit_id: docs
+template:
+    source_kind: external_git
+    source_repo: https://github.com/zack-nova/hyard-demo-docs-orbit.git
+    source_ref: orbit-template/docs
+    template_commit: c822a9f4a6d2853b30dc23d5fbf90c5fb5be7c31
+applied_at: 2026-05-10T00:46:35Z
+variables:
+    declarations: {}
+    resolved_at_apply: {}
+    unresolved_at_apply: []
+    observed_runtime_unresolved: []

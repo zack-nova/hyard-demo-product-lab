@@ -1,0 +1,61 @@
+package:
+    type: orbit
+    name: docs
+name: Docs Orbit
+description: Maintain project documentation entry points and update notes.
+meta:
+    file: .harness/orbits/docs.yaml
+    agents_template: |
+        Use the Docs Orbit when work changes project-facing documentation.
+
+        Read `docs/docs.md` before editing docs. Keep README, quickstart, and changelog
+        references consistent with the actual repository state. Record open documentation
+        follow-ups in the handoff instead of hiding them in source comments.
+    humans_template: |
+        Docs Orbit keeps the repository's public documentation entry points aligned.
+
+        Use it after feature work changes setup, commands, configuration, or release
+        behavior. A good handoff includes changed files, the reader path checked, and any
+        documentation debt left for later.
+    include_in_projection: true
+    include_in_write: true
+    include_in_export: true
+    include_description_in_orchestration: true
+capabilities:
+    commands:
+        paths:
+            include:
+                - commands/docs/**/*.md
+    skills:
+        local:
+            paths:
+                include:
+                    - skills/docs/*
+content:
+    - name: spec
+      role: rule
+      paths:
+        include:
+            - docs/docs.md
+            - docs/docs/**
+behavior:
+    scope:
+        projection_roles:
+            - meta
+            - subject
+            - rule
+            - process
+        write_roles:
+            - meta
+            - rule
+        export_roles:
+            - meta
+            - rule
+        orchestration_roles:
+            - meta
+            - rule
+            - process
+    orchestration:
+        include_orbit_description: true
+        materialize_agents_from_meta: true
+
